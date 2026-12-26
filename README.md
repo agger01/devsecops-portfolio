@@ -1,9 +1,9 @@
-# AJULO_sec
+# AJULO_sec — Cloud & DevSecOps Engineering Portfolio
 > **Built to eliminate bottlenecks: fast servers, tight security, automated pipelines.**
 
-🟢 **Status:** System Online | Hosted on AWS Ubuntu (`http://13.60.64.232`)
+🟢 **Live AWS Deployment:** [http://13.60.64.232](http://13.60.64.232) *(Hosted on Hardened AWS Ubuntu)*
 
-![AJULO_sec Live Preview](screenshot1.png)
+![AJULO_sec Live Preview](01-aws-portfolio-site/screenshot1.png)
 
 ---
 
@@ -14,30 +14,20 @@ Today, I bring that combined mindset into **Cloud and DevSecOps Engineering**—
 
 ---
 
-## Core Capabilities
+## Repository Architecture & Labs
 
-### 🛠️ Core Stack
-* Linux Administration
-* Docker & Kubernetes
-* AWS & Azure Cloud
-* Python Automation
-
-### 🔒 Security & Diagnostics
-* Vulnerability Assessment
-* Hardened Server Configs
-* Root-Cause Troubleshooting
-* CI/CD Pipeline Security
-
-### ⚡ Primary Focus
-* Eliminating Bottlenecks
-* Repeatable Infrastructure
-* Zero-Downtime Delivery
-* High-Availability Systems
+| Module | Domain | Focus Areas |
+| :--- | :--- | :--- |
+| **[`01-aws-portfolio-site`](./01-aws-portfolio-site)** | Cloud Web Hosting | Production HTML/CSS portfolio deployed on AWS EC2 (Ubuntu) |
+| **[`02-linux-hardening`](./02-linux-hardening)** | Server Security | SSH hardening, UFW firewall rules, Fail2Ban, and OS auditing |
+| **[`03-docker-kubernetes`](./03-docker-kubernetes)** | Containerization | Containerized workloads, Docker Compose, and K8s orchestration |
+| **[`04-cicd-pipelines`](./04-cicd-pipelines)** | Automated Delivery | Zero-downtime deployment workflows and security gates |
+| **[`05-python-automation`](./05-python-automation)** | Scripting & Tooling | Infrastructure automation, diagnostics, and vulnerability checks |
 
 ---
 
-## Repository Structure
-* `index.html` — Semantic HTML5 portfolio layout
-* `style.css` — Dark-mode terminal-inspired styling
-* `screenshot1.png` — Live AWS deployment preview
-* `README.md` — Project documentation & live architecture overview
+## Core Technical Stack
+* **Cloud & OS:** AWS (EC2, VPC, IAM, Security Groups), Azure, Linux Administration (Ubuntu / Kali)
+* **Containers & Orchestration:** Docker, Kubernetes
+* **Automation & CI/CD:** Python, Bash Scripting, Git, GitHub Actions
+* **Security & Diagnostics:** Vulnerability Assessment, Hardened Server Configs, Root-Cause Troubleshooting
